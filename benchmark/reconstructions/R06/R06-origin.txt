@@ -1,0 +1,19 @@
+Synthetic reconstruction
+Consumer credit report
+Borrower: Fictional Borrower 215
+Bureau: Experian
+Report date: 2025-08-27
+Coverage: All accounts
+Total accounts: 1
+
+Lender: Linden Finance
+Account number: XX4315
+Account type: Personal loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,500
+Current balance: INR 2,183
+Amount overdue: INR 290
+Account status: Active
+Payment history: 030
+Settlement status: None

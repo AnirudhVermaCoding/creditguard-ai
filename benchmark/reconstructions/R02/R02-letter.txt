@@ -1,0 +1,6 @@
+Lender confirmation
+Synthetic reconstruction
+Borrower: Fictional Borrower 211
+Bureau: Experian
+Document date: 2025-09-12
+We confirm account XX4311 will be removed.

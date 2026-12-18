@@ -1,0 +1,31 @@
+Synthetic reconstruction
+Consumer credit report
+Borrower: Fictional Borrower 215
+Bureau: Experian
+Report date: 2025-10-26
+Coverage: All accounts
+Total accounts: 2
+
+Lender: Iris Home Loans
+Account number: HH7315
+Account type: Home loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,500
+Current balance: INR 2,183
+Amount overdue: INR 290
+Account status: Active
+Payment history: 030
+Settlement status: None
+
+Lender: Linden Finance
+Account number: XX4315
+Account type: Personal loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,500
+Current balance: INR 2,183
+Amount overdue: INR 290
+Account status: Settled
+Payment history: 030
+Settlement status: None

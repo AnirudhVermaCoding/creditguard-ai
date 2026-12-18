@@ -1,0 +1,16 @@
+.git
+.venv
+.env
+.env.*
+**/node_modules
+**/.next
+**/.pytest_cache
+**/__pycache__
+**/*.sqlite*
+**/*.db
+**/uploads
+**/private-data
+**/test-results
+**/playwright-report
+screenshots
+

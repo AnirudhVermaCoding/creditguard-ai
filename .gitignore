@@ -1,0 +1,27 @@
+# Development environments and local settings
+.venv/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.cache/
+*.py[cod]
+*.log
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+/data/
+/uploads/
+/private/
+/private-data/
+test-results/
+playwright-report/
+frontend/public/pdf.worker.min.mjs
+

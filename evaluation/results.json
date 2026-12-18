@@ -1,0 +1,656 @@
+{
+  "datasets": {
+    "case_derived_reconstructions": {
+      "cases": 10,
+      "outcome_accuracy": 1.0,
+      "discrepancy": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 0,
+        "tn": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "regression": {
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "tn": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "abstention_rate": 0.3,
+      "false_positive_rate": 0.0,
+      "field_extraction": {
+        "amount": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "balance": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "borrower": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "bureau": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "count": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "coverage_marker": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "date": {
+          "correct": 20,
+          "total": 20,
+          "accuracy": 1.0
+        },
+        "identifier": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "lender": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "opened": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "overdue": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "ownership": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "payment_history": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "settlement": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "status": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        },
+        "type": {
+          "correct": 30,
+          "total": 30,
+          "accuracy": 1.0
+        }
+      },
+      "matching": {
+        "tp": 8,
+        "fp": 0,
+        "fn": 0,
+        "tn": 1,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "citation_correctness": 1.0,
+      "citation_spans": 51,
+      "unsupported_claim_rate": 0.0,
+      "conclusions_audited": 7,
+      "false_dispute_recommendation_rate": null,
+      "dispute_recommendations_emitted": 0,
+      "latency_ms": {
+        "p50": 0.664,
+        "p95": 11.34
+      },
+      "duplicate_uploads": {
+        "verified": 0,
+        "tested": 0
+      }
+    },
+    "synthetic_stress": {
+      "cases": 132,
+      "outcome_accuracy": 1.0,
+      "discrepancy": {
+        "tp": 42,
+        "fp": 0,
+        "fn": 0,
+        "tn": 90,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "regression": {
+        "tp": 6,
+        "fp": 0,
+        "fn": 0,
+        "tn": 126,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "abstention_rate": 0.318182,
+      "false_positive_rate": 0.0,
+      "field_extraction": {
+        "amount": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "balance": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "borrower": {
+          "correct": 258,
+          "total": 258,
+          "accuracy": 1.0
+        },
+        "bureau": {
+          "correct": 252,
+          "total": 258,
+          "accuracy": 0.976744
+        },
+        "count": {
+          "correct": 258,
+          "total": 258,
+          "accuracy": 1.0
+        },
+        "coverage_marker": {
+          "correct": 258,
+          "total": 258,
+          "accuracy": 1.0
+        },
+        "date": {
+          "correct": 258,
+          "total": 258,
+          "accuracy": 1.0
+        },
+        "identifier": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "lender": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "opened": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "overdue": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "ownership": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "payment_history": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "settlement": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "status": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        },
+        "type": {
+          "correct": 372,
+          "total": 372,
+          "accuracy": 1.0
+        }
+      },
+      "matching": {
+        "tp": 96,
+        "fp": 0,
+        "fn": 0,
+        "tn": 24,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "citation_correctness": 1.0,
+      "citation_spans": 588,
+      "unsupported_claim_rate": 0.0,
+      "conclusions_audited": 78,
+      "false_dispute_recommendation_rate": null,
+      "dispute_recommendations_emitted": 0,
+      "latency_ms": {
+        "p50": 1.097,
+        "p95": 6.451
+      },
+      "duplicate_uploads": {
+        "verified": 6,
+        "tested": 6
+      }
+    },
+    "held_out_templates": {
+      "cases": 24,
+      "outcome_accuracy": 0.833333,
+      "discrepancy": {
+        "tp": 4,
+        "fp": 0,
+        "fn": 4,
+        "tn": 16,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.666667,
+        "false_positive_rate": 0.0
+      },
+      "regression": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "tn": 20,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.666667,
+        "false_positive_rate": 0.0
+      },
+      "abstention_rate": 0.333333,
+      "false_positive_rate": 0.0,
+      "field_extraction": {
+        "amount": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "balance": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "borrower": {
+          "correct": 52,
+          "total": 52,
+          "accuracy": 1.0
+        },
+        "bureau": {
+          "correct": 52,
+          "total": 52,
+          "accuracy": 1.0
+        },
+        "count": {
+          "correct": 24,
+          "total": 48,
+          "accuracy": 0.5
+        },
+        "coverage_marker": {
+          "correct": 52,
+          "total": 52,
+          "accuracy": 1.0
+        },
+        "date": {
+          "correct": 52,
+          "total": 52,
+          "accuracy": 1.0
+        },
+        "identifier": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "lender": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "opened": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "overdue": {
+          "correct": 34,
+          "total": 68,
+          "accuracy": 0.5
+        },
+        "ownership": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "payment_history": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "settlement": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        },
+        "status": {
+          "correct": 34,
+          "total": 68,
+          "accuracy": 0.5
+        },
+        "type": {
+          "correct": 68,
+          "total": 68,
+          "accuracy": 1.0
+        }
+      },
+      "matching": {
+        "tp": 16,
+        "fp": 0,
+        "fn": 0,
+        "tn": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": 0.0
+      },
+      "citation_correctness": 1.0,
+      "citation_spans": 70,
+      "unsupported_claim_rate": 0.0,
+      "conclusions_audited": 8,
+      "false_dispute_recommendation_rate": null,
+      "dispute_recommendations_emitted": 0,
+      "latency_ms": {
+        "p50": 0.671,
+        "p95": 7.128
+      },
+      "duplicate_uploads": {
+        "verified": 0,
+        "tested": 0
+      }
+    },
+    "public_case_facts": {
+      "cases": 20,
+      "source_types": {
+        "reproduced_commission_order": 13,
+        "published_legal_reporting": 7
+      },
+      "status": "Reviewed narrative evidence. Extraction, matching and detection metrics are inapplicable without original documents."
+    },
+    "private_real_documents": {
+      "cases": 0,
+      "status": "Pending consented documents and independent labels."
+    }
+  },
+  "comparisons": {
+    "all_eligible": {
+      "naive": {
+        "cases": 166,
+        "outcome_accuracy": 0.572289,
+        "discrepancy": {
+          "tp": 52,
+          "fp": 24,
+          "fn": 2,
+          "tn": 88,
+          "precision": 0.684211,
+          "recall": 0.962963,
+          "f1": 0.8,
+          "false_positive_rate": 0.214286
+        },
+        "regression": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "tn": 155,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positive_rate": 0.0
+        },
+        "abstention_rate": 0.10241,
+        "false_positive_rate": 0.214286
+      },
+      "proposed": {
+        "cases": 166,
+        "outcome_accuracy": 0.975904,
+        "discrepancy": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 4,
+          "tn": 112,
+          "precision": 1.0,
+          "recall": 0.925926,
+          "f1": 0.961538,
+          "false_positive_rate": 0.0
+        },
+        "regression": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 2,
+          "tn": 155,
+          "precision": 1.0,
+          "recall": 0.818182,
+          "f1": 0.9,
+          "false_positive_rate": 0.0
+        },
+        "abstention_rate": 0.319277,
+        "false_positive_rate": 0.0
+      }
+    },
+    "single_prompt": {
+      "source": "Saved local observations",
+      "status": "measured",
+      "model": "qwen3:8b",
+      "eligible_ids": [
+        "S01-1",
+        "S05-1",
+        "S02-1",
+        "S09-1",
+        "S10-1",
+        "S11-1",
+        "S14-1",
+        "S13-1"
+      ],
+      "measured_ids": [
+        "S01-1",
+        "S05-1",
+        "S02-1",
+        "S09-1",
+        "S10-1",
+        "S11-1",
+        "S14-1",
+        "S13-1"
+      ],
+      "prompt_tokens": 5152,
+      "completion_tokens": 80,
+      "provider_fee_inr": 0,
+      "hardware_cost": "Unmeasured",
+      "llm": {
+        "cases": 8,
+        "outcome_accuracy": 0.125,
+        "discrepancy": {
+          "tp": 3,
+          "fp": 5,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.545455,
+          "false_positive_rate": 1.0
+        },
+        "regression": {
+          "tp": 1,
+          "fp": 7,
+          "fn": 0,
+          "tn": 0,
+          "precision": 0.125,
+          "recall": 1.0,
+          "f1": 0.222222,
+          "false_positive_rate": 1.0
+        },
+        "abstention_rate": 0.0,
+        "false_positive_rate": 1.0
+      },
+      "naive": {
+        "cases": 8,
+        "outcome_accuracy": 0.625,
+        "discrepancy": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "regression": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 7,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0,
+          "false_positive_rate": 0.0
+        },
+        "abstention_rate": 0.125,
+        "false_positive_rate": 0.0
+      },
+      "proposed": {
+        "cases": 8,
+        "outcome_accuracy": 1.0,
+        "discrepancy": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "tn": 5,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "regression": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 7,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "abstention_rate": 0.375,
+        "false_positive_rate": 0.0
+      }
+    }
+  },
+  "ablations": {
+    "without_history": {
+      "cases": 166,
+      "outcome_accuracy": 0.921687,
+      "discrepancy": {
+        "tp": 50,
+        "fp": 0,
+        "fn": 4,
+        "tn": 112,
+        "precision": 1.0,
+        "recall": 0.925926,
+        "f1": 0.961538,
+        "false_positive_rate": 0.0
+      },
+      "regression": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "tn": 155,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": 0.0
+      },
+      "abstention_rate": 0.319277,
+      "false_positive_rate": 0.0
+    },
+    "without_matching": {
+      "cases": 166,
+      "outcome_accuracy": 0.873494,
+      "discrepancy": {
+        "tp": 50,
+        "fp": 2,
+        "fn": 4,
+        "tn": 110,
+        "precision": 0.961538,
+        "recall": 0.925926,
+        "f1": 0.943396,
+        "false_positive_rate": 0.017857
+      },
+      "regression": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 2,
+        "tn": 155,
+        "precision": 1.0,
+        "recall": 0.818182,
+        "f1": 0.9,
+        "false_positive_rate": 0.0
+      },
+      "abstention_rate": 0.253012,
+      "false_positive_rate": 0.017857
+    },
+    "without_coverage": {
+      "cases": 166,
+      "outcome_accuracy": 0.891566,
+      "discrepancy": {
+        "tp": 52,
+        "fp": 0,
+        "fn": 2,
+        "tn": 112,
+        "precision": 1.0,
+        "recall": 0.962963,
+        "f1": 0.981132,
+        "false_positive_rate": 0.0
+      },
+      "regression": {
+        "tp": 9,
+        "fp": 0,
+        "fn": 2,
+        "tn": 155,
+        "precision": 1.0,
+        "recall": 0.818182,
+        "f1": 0.9,
+        "false_positive_rate": 0.0
+      },
+      "abstention_rate": 0.210843,
+      "false_positive_rate": 0.0
+    }
+  },
+  "methodology": "See evaluation/results.md. Latency is in-process local extraction through deterministic verification. Each eligible synthetic sample supplies a human-approved rule."
+}

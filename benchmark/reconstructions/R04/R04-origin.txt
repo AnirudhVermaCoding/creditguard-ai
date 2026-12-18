@@ -1,0 +1,19 @@
+Synthetic reconstruction
+Consumer credit report
+Borrower: Fictional Borrower 213
+Bureau: Experian
+Report date: 2025-08-25
+Coverage: All accounts
+Total accounts: 1
+
+Lender: Reed Credit
+Account number: XX4313
+Account type: Personal loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,300
+Current balance: INR 2,181
+Amount overdue: INR 288
+Account status: Active
+Payment history: 030
+Settlement status: None

@@ -1,0 +1,19 @@
+Synthetic reconstruction
+Consumer credit report
+Borrower: Fictional Borrower 211
+Bureau: Experian
+Report date: 2025-08-23
+Coverage: All accounts
+Total accounts: 1
+
+Lender: Aster Lending
+Account number: XX4311
+Account type: Personal loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,100
+Current balance: INR 2,179
+Amount overdue: INR 286
+Account status: Active
+Payment history: 030
+Settlement status: None

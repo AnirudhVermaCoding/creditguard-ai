@@ -1,0 +1,10 @@
+{"id": "R01", "family": "reappearance", "layout": "label_value", "source": "PUB-001", "gold": {"outcome": "REGRESSION_DETECTED", "matched_index": 1, "score_match": true}}
+{"id": "R02", "family": "ambiguous_id", "layout": "label_value", "source": "PUB-001", "gold": {"outcome": "AMBIGUOUS_MATCH", "matched_index": null, "score_match": true}}
+{"id": "R03", "family": "incorrect_settlement", "layout": "label_value", "source": "PUB-003", "gold": {"outcome": "FAIL", "matched_index": 1, "score_match": true}}
+{"id": "R04", "family": "open_after_closure", "layout": "label_value", "source": "PUB-004", "gold": {"outcome": "FAIL", "matched_index": 1, "score_match": true}}
+{"id": "R05", "family": "unfamiliar_present", "layout": "label_value", "source": "PUB-005", "gold": {"outcome": "FAIL", "matched_index": 1, "score_match": true}}
+{"id": "R06", "family": "legitimate_settlement", "layout": "label_value", "source": "PUB-008", "gold": {"outcome": "PASS", "matched_index": 1, "score_match": true}}
+{"id": "R07", "family": "valid_late_payment", "layout": "label_value", "source": "PUB-010", "gold": {"outcome": "PASS", "matched_index": 1, "score_match": true}}
+{"id": "R08", "family": "missing_origin", "layout": "label_value", "source": "PUB-013", "gold": {"outcome": "INSUFFICIENT_EVIDENCE", "matched_index": null, "score_match": false}}
+{"id": "R09", "family": "paid_closed", "layout": "label_value", "source": "PUB-014", "gold": {"outcome": "PASS", "matched_index": 1, "score_match": true}}
+{"id": "R10", "family": "missing_balance", "layout": "label_value", "source": "PUB-019", "gold": {"outcome": "INSUFFICIENT_EVIDENCE", "matched_index": 1, "score_match": true}}

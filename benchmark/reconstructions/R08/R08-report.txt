@@ -1,0 +1,31 @@
+Synthetic reconstruction
+Consumer credit report
+Borrower: Fictional Borrower 217
+Bureau: Experian
+Report date: 2025-10-28
+Coverage: All accounts
+Total accounts: 2
+
+Lender: Iris Home Loans
+Account number: HH7317
+Account type: Home loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,700
+Current balance: INR 2,185
+Amount overdue: INR 292
+Account status: Active
+Payment history: 030
+Settlement status: None
+
+Lender: Aster Lending
+Account number: XX4317
+Account type: Personal loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,700
+Current balance: INR 2,185
+Amount overdue: INR 292
+Account status: Active
+Payment history: 030
+Settlement status: None

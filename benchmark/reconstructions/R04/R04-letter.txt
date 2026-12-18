@@ -1,0 +1,6 @@
+Loan closure certificate
+Synthetic reconstruction
+Borrower: Fictional Borrower 213
+Bureau: Experian
+Document date: 2025-09-14
+We confirm account XX4313 has verified status equal to Closed.

@@ -1,0 +1,31 @@
+Synthetic reconstruction
+Consumer credit report
+Borrower: Fictional Borrower 219
+Bureau: Experian
+Report date: 2025-10-30
+Coverage: All accounts
+Total accounts: 2
+
+Lender: Iris Home Loans
+Account number: HH7319
+Account type: Home loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,900
+Current balance: INR 2,187
+Amount overdue: INR 294
+Account status: Active
+Payment history: 030
+Settlement status: None
+
+Lender: Reed Credit
+Account number: XX4319
+Account type: Personal loan
+Ownership: Individual
+Date opened: 2022-06-18
+Sanctioned amount: INR 39,900
+Current balance: Not reported
+Amount overdue: INR 294
+Account status: Active
+Payment history: 030
+Settlement status: None

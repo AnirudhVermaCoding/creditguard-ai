@@ -1,0 +1,65 @@
+{
+  "status": "measured",
+  "model": "qwen3:8b",
+  "records": [
+    {
+      "id": "S01-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 631,
+      "completion_tokens": 10,
+      "latency_ms": 13676.2
+    },
+    {
+      "id": "S05-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 641,
+      "completion_tokens": 10,
+      "latency_ms": 1525.65
+    },
+    {
+      "id": "S02-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 631,
+      "completion_tokens": 10,
+      "latency_ms": 1372.91
+    },
+    {
+      "id": "S09-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 637,
+      "completion_tokens": 10,
+      "latency_ms": 1442.65
+    },
+    {
+      "id": "S10-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 794,
+      "completion_tokens": 10,
+      "latency_ms": 1594.48
+    },
+    {
+      "id": "S11-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 636,
+      "completion_tokens": 10,
+      "latency_ms": 1428.4
+    },
+    {
+      "id": "S14-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 639,
+      "completion_tokens": 10,
+      "latency_ms": 1644.39
+    },
+    {
+      "id": "S13-1",
+      "outcome": "REGRESSION_DETECTED",
+      "prompt_tokens": 543,
+      "completion_tokens": 10,
+      "latency_ms": 1172.47
+    }
+  ],
+  "errors": [],
+  "provider_fee_inr": 0,
+  "hardware_cost": "Unmeasured"
+}
